@@ -41,18 +41,20 @@ four platforms, privacy engineering, agent safety, and self-hosted operations.
 [Case study](https://tayloraddison.dev/apps/homelake/) ·
 [Join the beta](https://homelake.app/beta)
 
-### On the App Store
+### On the App Store and Google Play
 
 **[GreenFolio](https://greenfol.io)**: a plant collection manager with a
 hand-built care engine, on-device intelligence instead of a server, a community
-feed and widgets. iPhone, iPad and the web; Android is coming to Google Play.
+feed and widgets. iPhone, iPad, Android and the web.
 [App Store](https://apps.apple.com/us/app/greenfolio-plant-collection/id6788582076) ·
+[Google Play](https://play.google.com/store/apps/details?id=com.taylab.greenfolio) ·
 [Case study](https://tayloraddison.dev/apps/greenfolio/)
 
 **[Jerv](https://jerv.app)**: a map game you play outside. Every street you
 walk, run or ride lights up and stays lit, with finds to hunt and locals to
-race. On the App Store since November 2026; Android is in testing.
+race. iPhone, Apple Watch, Android and the web.
 [App Store](https://apps.apple.com/us/app/jerv-light-up-every-street/id6804703760) ·
+[Google Play](https://play.google.com/store/apps/details?id=com.taylab.jerv) ·
 [Case study](https://tayloraddison.dev/apps/jerv/)
 
 **Demonstrates:** shipping native apps end to end, from design and on-device ML
