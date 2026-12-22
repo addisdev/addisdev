@@ -57,6 +57,11 @@ race. iPhone, Apple Watch, Android and the web.
 [Google Play](https://play.google.com/store/apps/details?id=com.taylab.jerv) ·
 [Case study](https://tayloraddison.dev/apps/jerv/)
 
+Both have a public API for scripts and AI assistants, documented at
+**[developers.taylab.tech](https://developers.taylab.tech)**: open data with no
+key, a person's own data with a scoped token, and an MCP server over the same
+operations.
+
 **Demonstrates:** shipping native apps end to end, from design and on-device ML
 to App Store review, releases and the backend they run on.
 
