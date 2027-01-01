@@ -65,9 +65,9 @@ operations.
 **Demonstrates:** shipping native apps end to end, from design and on-device ML
 to App Store review, releases and the backend they run on.
 
-### [Fleet Runner](https://github.com/addisdev/fleet-runner)
+### [Fleet Runner](https://taylab.tech/go/fleet-runner-github/profile)
 
-[![Fleet Runner: a shelf of old phones turned into a device lab](https://raw.githubusercontent.com/addisdev/fleet-runner/main/docs/img/banner.png)](https://github.com/addisdev/fleet-runner)
+[![Fleet Runner: a shelf of old phones turned into a device lab](https://raw.githubusercontent.com/taylab-studio/fleet-runner/main/docs/img/banner.png)](https://taylab.tech/go/fleet-runner-github/profile)
 
 A shelf of old phones turned into a device lab: one queued job runs UI tests,
 visual regression, battery experiments or on-device ML benchmarks across real
@@ -76,13 +76,13 @@ iOS and Android hardware, through five runners that share one tested protocol.
 **Demonstrates:** distributed systems, mobile platforms, protocol design,
 on-device ML evaluation, and test infrastructure.
 
-[Source](https://github.com/addisdev/fleet-runner) ·
-[Documentation](https://addisdev.github.io/fleet-runner/) ·
-[Releases](https://github.com/addisdev/fleet-runner/releases)
+[Source](https://taylab.tech/go/fleet-runner-github/profile) ·
+[Documentation](https://taylab.tech/go/fleet-runner-docs/profile) ·
+[Releases](https://github.com/taylab-studio/fleet-runner/releases)
 
-### [Actions Runners](https://github.com/addisdev/actions-runners)
+### [Actions Runners](https://taylab.tech/go/actions-runners-github/profile)
 
-[![Actions Runners: self-hosted GitHub Actions runners on one Mac](https://raw.githubusercontent.com/addisdev/actions-runners/main/docs/img/banner.png)](https://github.com/addisdev/actions-runners)
+[![Actions Runners: self-hosted GitHub Actions runners on one Mac](https://raw.githubusercontent.com/taylab-studio/actions-runners/main/docs/img/banner.png)](https://taylab.tech/go/actions-runners-github/profile)
 
 Register, supervise and observe a fleet of self-hosted GitHub Actions runners
 on one Apple Silicon Mac, with a dashboard that names the drift GitHub or
@@ -91,9 +91,9 @@ launchd alone would show as healthy.
 **Demonstrates:** CI/CD infrastructure, observability, macOS systems work, and
 failure modeling.
 
-[Source](https://github.com/addisdev/actions-runners) ·
-[Documentation](https://addisdev.github.io/actions-runners/) ·
-[Releases](https://github.com/addisdev/actions-runners/releases)
+[Source](https://taylab.tech/go/actions-runners-github/profile) ·
+[Documentation](https://taylab.tech/go/actions-runners-docs/profile) ·
+[Releases](https://github.com/taylab-studio/actions-runners/releases)
 
 ## Portfolio
 
